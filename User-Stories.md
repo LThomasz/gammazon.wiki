@@ -63,6 +63,7 @@
 - I want to be able to input my review by typing out a title and description into text boxes and input my 1-5 star rating by clicking on the number of stars on a star bar above the text box.
 - Both text boxes and the star input should be located just below the Reviews header on the /products/:productId.
 - I want to be able to submit my review by clicking a Submit Review button located below the review inputs.
+- If I leave out necessary data or input invalid data, I would like to be prompted to fix it with error messages that appear below the respective input boxes.
 - As a logged in user I want to be able to see my review on the top of the list of reviews after submitting.
 - As a logged out user if I click on the inputs or submit button I want to be prompted to login or signup with a modal which contains links to both the /login and /signup pages.
 
@@ -76,10 +77,13 @@
 - As a logged in user, I want to be able to edit my reviews by clicking an Edit button located to the right of my review's title on the /products/:productId page which will open a modal containing an edit review form.
 - When pressing the Edit button, I want to be prompted with a modal that contains an edit review form prepopulated with the old review information.
 - I want to be able to submit the edited review with an Update Review button that is located on the bottom of the modal.
+- If I leave out necessary data or input invalid data, I would like to be prompted to fix it with error messages that appear below the respective input boxes.
+- If I want to exit the modal without making changes, I should be able to click a cancel button located next to the Update Review button on the bottom of the modal.
 
 
 ## Delete Reviews
 
-- As a logged in user, I want to be able to delete my reviews by clicking a delete button.
+- As a logged in user, I want to be able to delete my reviews by clicking a delete button which is located next to the title of my review in the /products/:productId page.
+- When clicking the delete button, I want to permanently delete my review.
 
 
