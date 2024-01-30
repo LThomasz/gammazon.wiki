@@ -5,13 +5,14 @@ Gammazon is a e-commerce website that sells a variety wacky creative products th
 ## 1. Products
 
 - Logged in users should be able to create a product.
-- Logged in users should be able to view all the products available.
+- Logged in or logged out users should be able to view all the products available.
+- Logged in or logged out users should be able to view a specific product.
 - Logged in users should be able to edit a product listing that was created by the user.
 - Logged in users should be able to delete product listings that were created by the user.
 
 ## 2. Reviews
 - Logged in users should be able to create a review for a product.
-- Logged in users should be able to view the reviews on a product.
+- Logged in or logged out users should be able to view the reviews on a product.
 - Logged in users should be able to edit a review that was made by the user.
 - Logged in users should be able to delete reviews that were made by the user.
 
@@ -29,8 +30,8 @@ Gammazon is a e-commerce website that sells a variety wacky creative products th
 
 ## 5. Bonus: Search
 
-- Logged in users should be able to search for products.
-- Logged in users should be able to see all results for their search.
+- Logged in or logged out users should be able to search for products.
+- Logged in or logged out users should be able to see all results for their search.
 
 ## 6. Bonus: Orders
 
