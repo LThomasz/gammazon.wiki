@@ -21,6 +21,7 @@ Gammazon is a e-commerce website that sells a variety wacky creative products th
 - Logged in users should be able to add products to their cart.
 - Logged in users should be able to view all the products in their shopping cart.
 - Logged in users should be able to remove products from their shopping cart.
+- Logged in users should be able to make an order for the items in their shopping cart.
 
 ## 4. Wishlist
 
@@ -33,10 +34,11 @@ Gammazon is a e-commerce website that sells a variety wacky creative products th
 - Logged in or logged out users should be able to search for products.
 - Logged in or logged out users should be able to see all results for their search.
 
-## 6. Bonus: Orders
+## 6. Bonus: Order History
 
-- Logged in users should be able to make an order for the items in their shopping cart.
 - Logged in users should be able to view order history.
+- Logged in users should be able to reorder a past purchase.
+
 
 
 
