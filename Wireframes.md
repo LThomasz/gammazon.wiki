@@ -1,3 +1,2 @@
 
-
-![Capture](https://github.com/LThomasz/gammazon/assets/137991508/1b9dd1d7-3419-4380-9855-ab94becfbd1c)
+![image](https://github.com/LThomasz/gammazon/assets/137991508/73544486-9b18-4b64-893e-3587f56c90b3)
