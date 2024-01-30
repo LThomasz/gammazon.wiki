@@ -1,1 +1,2 @@
-![grammazonschema](https://github.com/LThomasz/gammazon/assets/137991508/2c9e8a0e-11b2-4f51-9303-0e2468a15ee1)
+
+![SCHEMAdiagram](https://github.com/LThomasz/gammazon/assets/137991508/60253a88-cd9a-4dec-a2c0-f2faa494cb36)
