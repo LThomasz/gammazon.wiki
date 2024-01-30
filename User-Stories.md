@@ -24,3 +24,43 @@
 - As an unauthorized user, I want to be able to log in to a Demo User account via an easy to find button on both the signup and login pages.
 - When used I would like the Demo User to to log me in to a demo account with normal user access to the site.
 
+# 1. Products
+
+## Create Products
+
+- As a logged in user, I want to be able to create a product for sale through a create product form.
+
+## View Products
+
+- As a logged in or logged out user, I want to be able to view all products on an all products page.
+- As a logged in or logged out user, I want to be able to view a product's information and reviews on the product on a product page.
+
+## Edit Products
+
+- As a logged in user, I want to be able to edit my product listings by clicking an Edit button.
+- When pressing the Edit button, I want to be able to edit my product listing with a form prepopulated with the old information.
+
+## Delete Products
+
+- As a logged in user, I want to be able to permanently delete a created product listing by clicking a Delete button.
+
+# 2. Reviews
+
+## Create Reviews
+
+- As a logged in user, I want to be able to create a review for a product on the product page through Post a Review button.
+
+## View Reviews
+
+- As a logged in or logged out user, I want to be able to view all reviews for a product on the product page.
+
+## Edit Reviews
+
+- As a logged in user, I want to be able to edit my reviews by clicking an Edit button.
+- When pressing the Edit button, I want to be able to edit my review with a form prepopulated with the old information
+
+## Delete Reviews
+
+- As a logged in user, I want to be able to delete my reviews by clicking a delete button.
+
+
