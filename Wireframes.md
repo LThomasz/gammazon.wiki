@@ -1,1 +1,2 @@
-![Untitled Diagram drawio](https://github.com/LThomasz/gammazon/assets/137991508/6b920f03-2644-4960-a5c2-5f2f6579bcd8)
+
+![Capture](https://github.com/LThomasz/gammazon/assets/137991508/2cce7e56-9757-4956-bca0-99afb56082ac)
